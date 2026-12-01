@@ -2,10 +2,10 @@ FROM ghcr.io/cloudpunks/alpine:3.24@sha256:3a7fd091452d064e70973d5d995e1fe535570
 ENTRYPOINT [""]
 
 # renovate: datasource=npm depName=@commitlint/cli
-ENV COMMITLINT_CLI_VERSION=21.2.4
+ENV COMMITLINT_CLI_VERSION=21.3.0
 
 # renovate: datasource=npm depName=@commitlint/config-conventional
-ENV COMMITLINT_CONFIG_VERSION=21.2.4
+ENV COMMITLINT_CONFIG_VERSION=21.3.0
 
 RUN apk update && \
   apk upgrade && \
